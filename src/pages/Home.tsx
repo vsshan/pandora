@@ -23,6 +23,13 @@ export default function Home() {
           <h1 className="text-xl font-bold text-text-light-primary dark:text-text-dark-primary">Home</h1>
         </div>
         <div className="flex items-center gap-1">
+          <button
+            onClick={() => navigate('/territory')}
+            aria-label="Territory map"
+            className="flex h-10 w-10 items-center justify-center rounded-full text-text-light-primary dark:text-text-dark-primary hover:bg-border-light dark:hover:bg-border-dark transition-colors"
+          >
+            <Icon name="map" className="text-2xl" />
+          </button>
           <button className="flex h-10 w-10 items-center justify-center rounded-full text-text-light-primary dark:text-text-dark-primary hover:bg-border-light dark:hover:bg-border-dark transition-colors">
             <Icon name="search" className="text-2xl" />
           </button>

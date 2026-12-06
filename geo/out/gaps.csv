@@ -1,0 +1,6 @@
+id,name,status,industry,revenue_mm,segment,territory_rm,assigned_rm,miles_from_office,lng,lat
+C0307,Company 0307,Prospect,Manufacturing,992.9,Mid-Market,Sarah Chen,,7.4,-87.58838,41.9807
+C0197,Company 0197,Client,Manufacturing,724.7,Mid-Market,,,8.7,-87.70929,41.98903
+C0053,Company 0053,Prospect,Manufacturing,952.7,Mid-Market,Elena Rossi,,17.3,-87.96371,41.9126
+C0223,Company 0223,Prospect,Manufacturing,700.1,Mid-Market,Sarah Chen,,18.7,-87.52022,42.13645
+C0375,Company 0375,Prospect,Manufacturing,150.7,Mid-Market,,,20.8,-87.96906,42.04177
