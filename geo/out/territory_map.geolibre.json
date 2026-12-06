@@ -15,7 +15,7 @@
   "basemapOpacity": 1,
   "layers": [
     {
-      "id": "2118e180-4921-4461-9da9-34ae29cee390",
+      "id": "f3531c48-dccb-4393-848d-38c77128c48b",
       "name": "Territory - Sarah Chen",
       "type": "geojson",
       "visible": true,
@@ -272,7 +272,7 @@
       }
     },
     {
-      "id": "e27251a5-660e-4557-b985-4505e3f9497a",
+      "id": "489faee5-752f-415c-9593-1aaccd0bd327",
       "name": "Territory - Marcus Webb",
       "type": "geojson",
       "visible": true,
@@ -529,7 +529,7 @@
       }
     },
     {
-      "id": "5dac237d-13f6-437f-a81b-ef3aae602023",
+      "id": "605beda8-1745-4393-81c6-a3afc1d938a5",
       "name": "Territory - Priya Patel",
       "type": "geojson",
       "visible": true,
@@ -786,7 +786,7 @@
       }
     },
     {
-      "id": "834f7ce6-33c1-4a48-a2a4-ad8550f4e5f6",
+      "id": "ba4397df-cd25-4f39-9d3a-667ab7877db2",
       "name": "Territory - David Okafor",
       "type": "geojson",
       "visible": true,
@@ -1043,7 +1043,7 @@
       }
     },
     {
-      "id": "3a043fee-c5f4-40ae-ac8c-c42bf325bdc6",
+      "id": "bd600844-7524-46b8-9f5b-450ae35d450a",
       "name": "Territory - Elena Rossi",
       "type": "geojson",
       "visible": true,
@@ -1300,7 +1300,7 @@
       }
     },
     {
-      "id": "22d3880d-f659-4751-bfd5-94e5dd06b448",
+      "id": "9bb72818-0f3b-4fc4-b913-d4381c359c69",
       "name": "30 mi radius",
       "type": "geojson",
       "visible": true,
@@ -1951,7 +1951,7 @@
       }
     },
     {
-      "id": "ed2f796e-7562-47a6-865c-933254ccff4d",
+      "id": "c86408b5-b0be-4066-90a0-22c87e0af31d",
       "name": "Prospects",
       "type": "geojson",
       "visible": true,
@@ -7604,7 +7604,7 @@
       }
     },
     {
-      "id": "2929a9ea-ab67-4a86-b8d1-b0edcd1dd79f",
+      "id": "712c3d7c-5d85-4c49-8a09-c438b1cb8d25",
       "name": "Clients",
       "type": "geojson",
       "visible": true,
@@ -10653,7 +10653,7 @@
       }
     },
     {
-      "id": "3a4e6459-a0ab-4f6c-9b8f-102c98b98658",
+      "id": "01890a21-1457-491f-9a13-052d01b60b2f",
       "name": "GAP: mid-market mfg <= 30 mi, no banker",
       "type": "geojson",
       "visible": true,
@@ -10909,7 +10909,7 @@
       }
     },
     {
-      "id": "b56f3c65-f490-4a25-9b0e-b5757c3a4377",
+      "id": "7aeaad3e-7ff8-421c-ab75-8a98f8d62452",
       "name": "Office",
       "type": "geojson",
       "visible": true,

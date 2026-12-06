@@ -117,4 +117,4 @@ In production, set all variables in the Cloudflare Pages dashboard. The Cloudfla
 - **Icons**: Google Material Symbols via the `Icon` component wrapper (`src/components/Icon.tsx`)
 - **TypeScript**: Strict mode with `noUnusedLocals` and `noUnusedParameters` — unused imports/variables are compile errors
 - **No linter**: No ESLint or Prettier configured; TypeScript strict mode is the sole code quality gate
-- **Routing**: React Router v6, two routes: `/` (Home) and `/company/:id` (CompanyProfile)
+- **Routing**: React Router v6, three routes: `/` (Home), `/company/:id` (CompanyProfile), `/territory` (GeoLibre map from `public/territory/`, regenerate with `python geo/territory_poc.py`)

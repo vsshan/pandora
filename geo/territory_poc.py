@@ -5,7 +5,7 @@ coverage gap: mid-market manufacturers within RADIUS_MI of the office with no
 assigned banker.
 
     pip install geolibre
-    python geo/territory_poc.py      # writes geo/out/territory_map.html (+ .geolibre.json, gaps.csv)
+    python geo/territory_poc.py      # writes geo/out/* and public/territory/{map.html,gaps.json} for the /territory page
 
 Open the HTML in a browser (it embeds web.geolibre.app), or drag the
 geo/out/*.geojson files into https://web.geolibre.app directly.
@@ -21,6 +21,7 @@ OFFICE = (-87.6298, 41.8781)  # (lng, lat) Chicago
 RADIUS_MI = 30
 EARTH_MI = 3958.8
 OUT = Path(__file__).parent / "out"
+PUBLIC = Path(__file__).parent.parent / "public" / "territory"  # served by Vite / Cloudflare Pages
 
 # RM territories as wedges (bearing from/to, degrees) out to 45 mi. 300-360 deg is deliberately uncovered.
 RMS = [
@@ -163,7 +164,9 @@ def main():
     m.add_geojson(layers["office"], name="Office", fillColor="#111827", strokeColor="#fbbf24",
                   strokeWidth=3, circleRadius=9, fillOpacity=1)
     m.save_project(str(OUT / "territory_map.geolibre.json"))
-    m.to_html(str(OUT / "territory_map.html"), title="Pandora - Territory & Coverage", height="100vh")
+    PUBLIC.mkdir(parents=True, exist_ok=True)
+    m.to_html(str(PUBLIC / "map.html"), title="Pandora - Territory & Coverage", height="100vh")
+    (PUBLIC / "gaps.json").write_text(json.dumps(sorted(gaps, key=lambda c: c["miles_from_office"]), indent=1))
 
     print(f"{len(companies)} companies, {len(gaps)} gaps -> {OUT}")
     for g in sorted(gaps, key=lambda c: c["miles_from_office"]):
